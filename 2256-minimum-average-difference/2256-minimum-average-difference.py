@@ -2,6 +2,7 @@ class Solution:
     def minimumAverageDifference(self, nums: list[int]) -> int:
         lSum = 0
         rSum = sum(nums)
+        if rSum == 0: return 0
         n = len(nums)
         min_d = float("inf")
         res = 0 
