@@ -8,7 +8,6 @@ class Solution:
         for i in range(n):
             lSum += nums[i]
             rSum -= nums[i]
-            # print(i, i + 1, n - i - 1, lSum, rSum)
             if n - i - 1 != 0:
                 diff = abs(floor(lSum/(i + 1)) - floor(rSum/ (n - i - 1)))
             else:
