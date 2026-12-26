@@ -6,7 +6,6 @@ class Solution:
             b_arr[b] *= -1
         
         res = []
-
         for i, b in enumerate(b_arr):
             if b == 1:
                 res.append(i)
