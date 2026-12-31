@@ -8,9 +8,11 @@ class Solution:
         res = 0
         curr_max = 0
         for n, val in nodes.items():
-            if val > curr_max:
-                res = n
-                curr_max = val
+            # if val > curr_max:
+            #     res = n
+            #     curr_max = val
+            if val == len(edges):
+                return n
         
         return res
 
